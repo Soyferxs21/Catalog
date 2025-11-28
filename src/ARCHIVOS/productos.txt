@@ -1,0 +1,267 @@
+001;Ropa;Dama;Vestido;Zara;CH;Mujer;250;vestido.jpg;NO;Tela ligera y comoda
+002;Calzado;Caballero;Tenis deportivos;Nike;G;Hombre;750;tenis1.jpeg;SI;Ideal para correr
+003;Belleza;Infantil;Perfume dulce;Barbie;M;Niña;180;perfume1.png;NO;Fragancia floral suave
+750;Belleza;Dama;Perfume floral;Chanel;M;Mujer;980;perfume750.jpg;SI;Fragancia elegante con notas de jazmín
+314;Belleza;Dama;Base líquida;Maybelline;M;Mujer;260;base314.jpg;SI;Cobertura uniforme y ligera
+845;Belleza;Dama;Crema hidratante;Nivea;G;Mujer;180;crema845.jpg;NO;Hidratación profunda para todo tipo de piel
+120;Belleza;Dama;Labial mate;MAC;CH;Mujer;320;labial1120.jpg;SI;Color intenso y de larga duración
+361;Belleza;Dama;Shampoo revitalizante;Pantene;G;Mujer;150;shampoo361.jpg;SI;Fortalece y da brillo al cabello
+067;Ropa;Caballero; Playera deportiva; Nike;CH;Mujer; 350; nike 7.jpg;NO; Tela transpirable ajustada
+880;Belleza;Caballero;Colonia cítrica;Calvin Klein;M;Hombre;850;colonia880.jpg;SI;Aroma fresco y energizante
+255;Belleza;Dama;Mascarilla facial;Garnier;M;Mujer;90;mascarilla255.jpg;SI;Purifica e hidrata la piel
+902;Belleza;Dama;Acondicionador nutritivo;L’Oréal;G;Mujer;170;acond902.jpg;SI;Cabello suave y sin frizz
+159;Belleza;Dama;Delineador líquido;Rimmel;CH;Mujer;210;delineador159.jpg;NO;Trazos precisos y resistentes al agua
+786;Belleza;Dama;Perfume frutal;Victoria’s Secret;M;Mujer;780;perfume786.jpg;SI;Fragancia dulce con toques de vainilla
+935;Belleza;Dama;Crema corporal;Dove;G;Mujer;160;crema935.jpg;SI;Suaviza y nutre la piel seca
+540;Belleza;Dama;Sérum capilar;Kerastase;CH;Mujer;450;serum540.jpg;NO;Repara puntas abiertas y da brillo
+118;Belleza;Dama;Sombras de ojos;Urban Decay;M;Mujer;560;sombras118.jpg;SI;Paleta de tonos intensos y duraderos
+702;Belleza;Dama;Tinte para cabello;Schwarzkopf;M;Mujer;300;tinte702.jpg;SI;Color intenso con brillo natural
+304;Belleza;Dama;Exfoliante facial;Neutrogena;M;Mujer;190;exfo1304.jpg;SI;Limpieza profunda con microgránulos
+239;Belleza;Dama;Polvo compacto;L’Oréal;M;Mujer;250;polvo239.jpg;SI;Control de brillo y acabado sedoso
+471;Belleza;Dama;Perfume floral suave;Guess;M;Mujer;720;perfume471.jpg;NO;Aroma romántico y femenino
+059;Belleza;Dama;Crema reafirmante;Olay;G;Mujer;310;crema059.jpg;SI;Mejora la firmeza de la piel
+841;Belleza;Dama;Spray fijador;Tresemmé;M;Mujer;210;spray841.jpg;SI;Fijación fuerte sin residuos
+132;Belleza;Dama;Máscara de pestañas;Maybelline;M;Mujer;280;mascara132.jpg;SI;Volumen y definición extrema
+958;Belleza;Dama;Perfume oriental;Dior;M;Mujer;1200;perfume958.jpg;SI;Notas amaderadas y especiadas
+703;Belleza;Dama;Aceite hidratante;Bio-Oil;G;Mujer;270;aceite703.jpg;SI;Mejora apariencia de cicatrices y estrías
+421;Belleza;Dama;Corrector líquido;NYX;CH;Mujer;230;corrector421.jpg;NO;Corrige imperfecciones al instante
+034;Belleza;Dama;Mascarilla capilar;Herbal Essences;M;Mujer;200;mascarilla034.jpg;SI;Nutre profundamente el cabello
+804;Belleza;Dama;Tónico facial;Clinique;M;Mujer;340;tonico804.jpg;SI;Equilibra el pH de la piel
+990;Belleza;Dama;Iluminador facial;Fenty Beauty;M;Mujer;410;ilum990.jpg;SI;Aporta brillo natural y radiante
+622;Belleza;Dama;Crema para peinar;Sedal;G;Mujer;130;crema622.jpg;SI;Facilita el peinado y evita el frizz
+448;Belleza;Dama;Perfume suave;Escada;M;Mujer;760;perfume448.jpg;SI;Aroma fresco con notas frutales
+037;Belleza;Dama;Sérum anti-edad;Estée Lauder;CH;Mujer;950;serum037.jpg;NO;Reduce líneas finas y mejora elasticidad
+694;Belleza;Dama;Shampoo hidratante;OGX;G;Mujer;160;shampoo694.jpg;SI;Suaviza y revitaliza el cabello seco
+079;Belleza;Dama;Exfoliante corporal;The Body Shop;M;Mujer;220;exfo1079.jpg;SI;Deja la piel suave y perfumada
+508;Belleza;Dama;Base compacta;CoverGirl;M;Mujer;260;base508.jpg;SI;Textura ligera con acabado natural
+276;Belleza;Dama;Body Mist floral;Bath & Body Works;G;Mujer;450;mist276.jpg;SI;Fragancia suave para uso diario
+514;Belleza;Dama;Acondicionador reparador;Dove;M;Mujer;170;acond514.jpg;SI;Restaura el cabello dañado
+626;Belleza;Dama;Crema para manos;Eucerin;CH;Mujer;150;manos626.jpg;SI;Suaviza y protege la piel seca
+458;Belleza;Dama;Brillo labial;Sephora;CH;Mujer;190;brillo458.jpg;SI;Acabado luminoso y no pegajoso
+783;Belleza;Dama;Perfume vainilla;Yves Rocher;M;Mujer;540;perfume783.jpg;SI;Aroma dulce con notas cálidas
+045;Belleza;Dama;Gel limpiador;CeraVe;M;Mujer;210;gel045.jpg;SI;Limpieza suave sin resecar
+327;Belleza;Dama;Polvo traslúcido;Kiko Milano;M;Mujer;250;polvo327.jpg;SI;Fija el maquillaje sin brillo
+951;Belleza;Dama;Tratamiento capilar;Redken;M;Mujer;430;trat951.jpg;SI;Fortalece el cabello débil
+412;Belleza;Dama;Jabón líquido;Palmolive;G;Mujer;130;jabon412.jpg;SI;Aroma fresco y textura cremosa
+128;Belleza;Dama;Delineador de cejas;Benefit;CH;Mujer;290;cejas128.jpg;NO;Define y da forma natural a las cejas
+690;Belleza;Dama;Perfume floral cítrico;Tous;M;Mujer;680;perfume690.jpg;SI;Aroma fresco y juvenil
+933;Belleza;Dama;Crema de noche;Vichy;M;Mujer;520;crema933.jpg;SI;Regenera la piel mientras duermes
+215;Belleza;Dama;Spray protector de calor;Tresemmé;M;Mujer;230;spray215.jpg;SI;Protege del calor de plancha y secadora
+097;Belleza;Dama;Loción corporal;Nivea;G;Mujer;170;locion097.jpg;SI;Hidratación profunda de larga duración
+562;Belleza;Dama;Base mate;L.A. Girl;M;Mujer;240;base562.jpg;SI;Controla brillo y cubre imperfecciones
+781;Belleza;Dama;Perfume floral;Carolina Herrera;M;Mujer;890;perfume781.jpg;SI;Aroma sofisticado y duradero
+014;Belleza;Dama;Agua micelar;Bioderma;M;Mujer;310;agua014.jpg;SI;Limpia y desmaquilla suavemente
+603;Belleza;Dama;Acondicionador de brillo;Herbal Essences;M;Mujer;170;acond603.jpg;SI;Cabello sedoso y brillante
+242;Belleza;Dama;Sombras compactas;L’Oréal;M;Mujer;260;sombras242.jpg;SI;Tonos suaves de larga duración
+878;Belleza;Dama;Perfume floral frutal;Lancôme;M;Mujer;1050;perfume878.jpg;SI;Aroma elegante y femenino
+493;Belleza;Dama;Crema exfoliante;Neutrogena;M;Mujer;220;crema493.jpg;SI;Elimina impurezas y suaviza la piel
+316;Belleza;Dama;Crema anti-frizz;John Frieda;M;Mujer;260;crema316.jpg;SI;Controla el frizz y da suavidad
+735;Belleza;Dama;Labial líquido;NYX;CH;Mujer;230;labial735.jpg;SI;Acabado mate de larga duración
+187;Belleza;Dama;Contorno de ojos;Clinique;CH;Mujer;420;contorno187.jpg;NO;Reduce bolsas y ojeras
+512;Belleza;Dama;Shampoo reparador;Pantene;G;Mujer;160;shampoo512.jpg;SI;Fortalece y nutre el cabello
+694;Belleza;Dama;Corrector cremoso;Revlon;CH;Mujer;250;corrector694.jpg;SI;Cubre imperfecciones sin resecar
+041;Belleza;Dama;Crema nutritiva;Vaseline;M;Mujer;180;crema041.jpg;SI;Suaviza la piel áspera
+832;Belleza;Caballero;Colonia ligera;Adolfo Domínguez;M;Mujer;740;perfume832.jpg;SI;Aroma limpio y natural
+575;Belleza;Dama;Aceite capilar;Moroccanoil;CH;Mujer;520;aceite575.jpg;SI;Nutre y da brillo al cabello
+364;Belleza;Dama;Crema antiedad;L’Oréal;M;Mujer;390;crema364.jpg;SI;Reduce arrugas y mejora elasticidad
+486;Belleza;Dama;Base iluminadora;Dior;M;Mujer;620;base486.jpg;SI;Da luminosidad y acabado radiante
+249;Belleza;Dama;Shampoo volumen;Head & Shoulders;G;Mujer;150;shampoo249.jpg;SI;Aumenta el volumen y frescura
+502;Belleza;Dama;Pestañina waterproof;Essence;M;Mujer;210;mascara502.jpg;SI;Resistente al agua y de alta duración
+004;Hogar;Dama;Cojin decorativo;IKEA;M;Mujer;120;cojin1.png;SI;Relleno de algodon suave
+011;Accesorios;Dama;Collar elegante;Swarovski;CH;Mujer;216;collarelegante011.jpg;SI;Collar elegante de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+023;Accesorios;Dama;Bolsa de mano;Michael Kors;S;Mujer;348;bolsademano023.jpg;NO;Bolsa de mano de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+064;Accesorios;Caballero;Reloj inteligente;Samsung;M;Hombre;457;relojinteliligente064.jpg;SI;Reloj inteligente de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+155;Accesorios;Caballero;Lámpara decorativa;Philips;G;Hombre;564;lámparadecorativa155.jpg;NO;Lámpara decorativa de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+228;Accesorios;Caballero;Gorra deportiva;Nike;S;Hombre;1149;gorradeportiva228.jpg;NO;Gorra deportiva de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+366;Accesorios;Caballero;Pulsera de acero;Guess;CH;Hombre;803;pulseradeacero366.jpg;SI;Pulsera de acero de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+427;Accesorios;Dama;Bufanda de lana;Zara;M;Mujer;1113;bufandadelana427.jpg;NO;Bufanda de lana de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+539;Accesorios;Dama;Audífonos inalámbricos;Sony;G;Mujer;332;audifonosinalambricos539.jpg;SI;Audífonos inalámbricos de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+604;Accesorios;Dama;Cinturón de piel;Hugo Boss;M;Mujer;569;cinturóndepiel604.jpg;SI;Cinturón de piel de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+667;Accesorios;Caballero;Gafas de sol;Ray-Ban;G;Hombre;1035;gafasdesol667.jpg;NO;Gafas de sol de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+725;Accesorios;Dama;Reloj de pared moderno;Casio Home;M;Mujer;766;relojdeparedmoderno725.jpg;NO;Reloj de pared moderno de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+810;Accesorios;Caballero;Cargador portátil;Anker;S;Hombre;1015;cargadorportátil810.jpg;SI;Cargador portátil de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+872;Accesorios;Dama;Aretes de plata;Pandora;CH;Mujer;567;aretesdeplata872.jpg;NO;Aretes de plata de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+945;Accesorios;Dama;Sombrero clásico;H&M;M;Mujer;1132;sombreroclásico945.jpg;NO;Sombrero clásico de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+987;Accesorios;Caballero;Mochila urbana;Puma;CH;Hombre;1081;mochilaurbana987.jpg;NO;Mochila urbana de alta calidad, ideal para uso diario o como regalo. Diseño moderno y materiales duraderos.
+006;Accesorios;Caballero;Bolso tote;Coach;G;Hombre;833;bolsotote006.jpg;SI;Bolso tote elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+092;Accesorios;Caballero;Anillo ajustable;Tiffany & Co.;CH;Hombre;337;anilloajustable092.jpg;NO;Anillo ajustable elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+174;Accesorios;Caballero;Smartwatch deportivo;Garmin;G;Hombre;750;smartwatchdeportivo174.jpg;SI;Smartwatch deportivo elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+263;Accesorios;Dama;Guantes de cuero;Prada;M;Mujer;310;guantesdecuero263.jpg;NO;Guantes de cuero elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+358;Accesorios;Dama;Espejo decorativo;IKEA;S;Mujer;331;espejodecorativo358.jpg;NO;Espejo decorativo elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+472;Accesorios;Dama;Pañuelo de seda;Louis Vuitton;CH;Mujer;737;pañuelodeseda472.jpg;SI;Pañuelo de seda elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+519;Accesorios;Caballero;Collar minimalista;Tous;CH;Hombre;294;collarminimalista519.jpg;NO;Collar minimalista elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+607;Accesorios;Dama;Soporte para celular;Belkin;M;Mujer;361;soporteparacelular607.jpg;NO;Soporte para celular elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+688;Accesorios;Dama;Cartera compacta;Fossil;CH;Mujer;861;carteracompacta688.jpg;NO;Cartera compacta elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+746;Accesorios;Caballero;Sombrero playero;Gucci;M;Hombre;378;sombreroplayero746.jpg;NO;Sombrero playero elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+829;Accesorios;Dama;Brazalete de cuero;Montblanc;M;Mujer;363;brazaletedecuero829.jpg;SI;Brazalete de cuero elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+864;Accesorios;Caballero;Organizador de escritorio;Muji;M;Hombre;1075;organizadordeescritorio864.jpg;NO;Organizador de escritorio elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+918;Accesorios;Caballero;Teclado inalámbrico;Logitech;S;Hombre;518;tecladoinalámbrico918.jpg;NO;Teclado inalámbrico elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+953;Accesorios;Caballero;Reloj clásico;Daniel Wellington;M;Hombre;153;relojclásico953.jpg.jpg;SI;Reloj clásico elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+996;Accesorios;Caballero;Bandolera casual;Levi’s;S;Hombre;927;bandoleracasual996.jpg;SI;Bandolera casual elegante y funcional, fabricado con materiales resistentes y detalles únicos. Perfecto para cualquier ocasión.
+273;Calzado;Caballero;tenis deportivos;Nike;G;Hombre;750;caballero1.jpg;NO;ideal para correr
+058;Calzado;Caballero;botines;Nike;26;Hombre;700;caballero2.jpg;SI;calzado resistente y cómodo para uso diario
+402;Calzado;Caballero;zapatos formales;Adidas;27;Hombre;715;caballero3.jpg;NO;calzado resistente y cómodo para uso diario
+197;Calzado;Caballero;tenis deportivos;Vans;28;Hombre;730;caballero4.jpg;NO;calzado resistente y cómodo para uso diario
+008;Calzado;Caballero;botas de alpinismo;Timberland;29;Hombre;745;caballero5.jpg;NO;calzado resistente y cómodo para uso diario
+619;Calzado;Caballero;sandalias;Jordan;30;Hombre;760;caballero6.jpg;SI;calzado resistente y cómodo para uso diario
+355;Calzado;Caballero;botas;Crocs;31;Hombre;775;caballero7.jpg;NO;calzado resistente y cómodo para uso diario
+792;Calzado;Caballero;zapatos casuales;Converse;26;Hombre;790;caballero8.jpg;NO;calzado resistente y cómodo para uso diario
+146;Calzado;Caballero;zapatos de vestir;Reebok;27;Hombre;805;caballero9.jpg;NO;calzado resistente y cómodo para uso diario
+500;Calzado;Caballero;tenis urbanos;Puma;28;Hombre;820;caballero10.jpg;SI;calzado resistente y cómodo para uso diario
+284;Calzado;Caballero;tenis urbanos;New Balance;29;Hombre;835;caballero11.jpg;NO;calzado resistente y cómodo para uso diario
+017;Calzado;Caballero;botines;Nike;30;Hombre;850;caballero12.jpg;NO;calzado resistente y cómodo para uso diario
+611;Calzado;Caballero;zapatos formales;Adidas;31;Hombre;865;caballero13.jpg;SI;calzado resistente y cómodo para uso diario
+745;Calzado;Caballero;tenis deportivos;Vans;26;Hombre;880;caballero14.jpg;NO;calzado resistente y cómodo para uso diario
+904;Calzado;Caballero;mocasines;Timberland;27;Hombre;895;caballero15.jpg;NO;calzado resistente y cómodo para uso diario
+359;Calzado;Caballero;sandalias;Jordan;28;Hombre;910;caballero16.jpg;SI;calzado resistente y cómodo para uso diario
+019;Calzado;Caballero;botas de trabajo;Crocs;29;Hombre;925;caballero17.jpg;NO;calzado resistente y cómodo para uso diario
+662;Calzado;Caballero;zapatos casuales;Converse;30;Hombre;940;caballero18.jpg;NO;calzado resistente y cómodo para uso diario
+734;Calzado;Caballero;zapatos de vestir;Reebok;31;Hombre;955;caballero19.jpg;NO;calzado resistente y cómodo para uso diario
+053;Calzado;Caballero;tenis;Puma;26;Hombre;970;caballero20.jpg;SI;calzado resistente y cómodo para uso diario
+441;Calzado;Caballero;tenis urbanos;New Balance;27;Hombre;985;caballero21.jpg;NO;calzado resistente y cómodo para uso diario
+238;Calzado;Caballero;botines;Gucci;28;Hombre;1000;caballero22.jpg;NO;calzado resistente y cómodo para uso diario
+315;Calzado;Caballero;tenis formales;Alexander Mcqueen;29;Hombre;1015;caballero23.jpg;SI;calzado resistente y cómodo para uso diario
+784;Calzado;Caballero;tenis deportivos;Vans;30;Hombre;1030;caballero24.jpg;NO;calzado resistente y cómodo para uso diario
+957;Calzado;Caballero;mocasines;Timberland;31;Hombre;1045;caballero25.jpg;NO;calzado resistente y cómodo para uso diario
+689;Calzado;Caballero;sandalias;Jordan;26;Hombre;1060;caballero26.jpg;SI;calzado resistente y cómodo para uso diario
+147;Calzado;Caballero;botas de trabajo;Nike;27;Hombre;1075;caballero27.jpg;NO;calzado resistente y cómodo para uso diario
+073;Calzado;Caballero;zapatos casuales;Converse;28;Hombre;1090;caballero28.jpg;NO;calzado resistente y cómodo para uso diario
+821;Calzado;Dama;tacones;Andrea;3;Mujer;650;dama1.jpg;NO;calzado moderno, elegante y cómodo
+426;Calzado;Dama;botas altas;Andrea;4;Mujer;662;dama2.jpg;NO;calzado moderno, elegante y cómodo
+028;Calzado;Dama;botas;Andrea;5;Mujer;674;dama3.jpg;NO;calzado moderno, elegante y cómodo
+567;Calzado;Dama;sandalias;Timberland;6;Mujer;686;dama4.jpg;NO;calzado moderno, elegante y cómodo
+105;Calzado;Dama;tenis deportivos;Jordan;7;Mujer;698;dama5.jpg;SI;calzado moderno, elegante y cómodo
+220;Calzado;Dama;zapatillas;Andrea;8;Mujer;710;dama6.jpg;NO;calzado moderno, elegante y cómodo
+068;Calzado;Dama;mocasines;Andrea;3;Mujer;722;dama7.jpg;NO;calzado moderno, elegante y cómodo
+942;Calzado;Dama;botines;Reebok;4;Mujer;734;dama8.jpg;SI;calzado moderno, elegante y cómodo
+353;Calzado;Dama;zapatillas;Puma;5;Mujer;746;dama9.jpg;NO;calzado moderno, elegante y cómodo
+999;Calzado;Dama;crocs para dama;New Balance;6;Mujer;758;dama10.jpg;NO;calzado moderno, elegante y cómodo
+540;Calzado;Dama;tacones;Nike;7;Mujer;770;dama11.jpg;NO;calzado moderno, elegante y cómodo
+414;Calzado;Dama;botas altas;Adidas;8;Mujer;782;dama12.jpg;NO;calzado moderno, elegante y cómodo
+812;Calzado;Dama;bailarinas;Vans;3;Mujer;794;dama13.jpg;NO;calzado moderno, elegante y cómodo
+237;Calzado;Dama;sandalias;Timberland;4;Mujer;806;dama14.jpg;NO;calzado moderno, elegante y cómodo
+650;Calzado;Dama;tenis casuales;Jordan;5;Mujer;818;dama15.jpg;SI;calzado moderno, elegante y cómodo
+591;Calzado;Dama;plataformas;Crocs;6;Mujer;830;dama16.jpg;NO;calzado moderno, elegante y cómodo
+304;Calzado;Dama;mocasines;Converse;7;Mujer;842;dama17.jpg;NO;calzado moderno, elegante y cómodo
+221;Calzado;Dama;botines;Reebok;8;Mujer;854;dama18.jpg;NO;calzado moderno, elegante y cómodo
+938;Calzado;Dama;tenis;Puma;3;Mujer;866;dama19.jpg;SI;calzado moderno, elegante y cómodo
+152;Calzado;Dama;crocs para dama;New Balance;4;Mujer;878;dama20.jpg;NO;calzado moderno, elegante y cómodo
+485;Calzado;Dama;tacones;Nike;5;Mujer;890;dama21.jpg;NO;calzado moderno, elegante y cómodo
+290;Calzado;Dama;botas altas;Adidas;6;Mujer;902;dama22.jpg;NO;calzado moderno, elegante y cómodo
+546;Calzado;Dama;tenis;Vans;7;Mujer;914;dama23.jpg;SI;calzado moderno, elegante y cómodo
+016;Calzado;Dama;sandalias;Timberland;8;Mujer;926;dama24.jpg;NO;calzado moderno, elegante y cómodo
+775;Calzado;Dama;tenis casuales;Jordan;3;Mujer;938;dama25.jpg;NO;calzado moderno, elegante y cómodo
+809;Calzado;Dama;plataformas;Crocs;4;Mujer;950;dama26.jpg;NO;calzado moderno, elegante y cómodo
+726;Calzado;Dama;mocasines;Converse;5;Mujer;962;dama27.jpg;NO;calzado moderno, elegante y cómodo
+181;Calzado;Infantil;tenis escolares;Nike;18;Niño;400;infantil1.jpg;NO;calzado ligero y divertido para niños
+540;Calzado;Infantil;botas de lluvia;Adidas;19;Niño;410;infantil2.jpg;NO;calzado ligero y divertido para niños
+127;Calzado;Infantil;sandalias infantiles;Vans;20;Niño;420;infantil3.jpg;NO;calzado ligero y divertido para niños
+463;Calzado;Infantil;zapatos escolares;Timberland;21;Niño;430;infantil4.jpg;NO;calzado ligero y divertido para niños
+972;Calzado;Infantil;crocs infantiles;Jordan;22;Niño;440;infantil5.jpg;NO;calzado ligero y divertido para niños
+683;Calzado;Infantil;tenis con luces;Crocs;23;Niño;450;infantil6.jfif;NO;calzado ligero y divertido para niños
+116;Calzado;Infantil;zapatos deportivos;Converse;18;Niño;460;infantil7.jpg;NO;calzado ligero y divertido para niños
+843;Calzado;Infantil;botitas;Reebok;19;Niño;470;infantil8.jpg;NO;calzado ligero y divertido para niños
+900;Calzado;Infantil;sandalias de verano;Puma;20;Niño;480;infantil9.jpg;NO;calzado ligero y divertido para niños
+129;Calzado;Infantil;zapatos de velcro;New Balance;21;Niño;490;infantil10.jpg;NO;calzado ligero y divertido para niños
+703;Calzado;Infantil;tenis escolares;Nike;22;Niño;500;infantil11.jpg;NO;calzado ligero y divertido para niños
+205;Calzado;Infantil;botas de lluvia;Adidas;23;Niño;510;infantil12.jpg;NO;calzado ligero y divertido para niños
+740;Calzado;Infantil;sandalias infantiles;Vans;18;Niño;520;infantil13.jpg;NO;calzado ligero y divertido para niños
+319;Calzado;Infantil;zapatos escolares;Timberland;19;Niño;530;infantil14.jpg;NO;calzado ligero y divertido para niños
+978;Calzado;Infantil;crocs infantiles;Jordan;20;Niño;540;infantil15.jpg;NO;calzado ligero y divertido para niños
+090;Calzado;Infantil;tenis con luces;Crocs;21;Niño;550;infantil16.jpg;NO;calzado ligero y divertido para niños
+177;Calzado;Infantil;zapatos deportivos;Converse;22;Niño;560;infantil17.jpg;NO;calzado ligero y divertido para niños
+546;Calzado;Infantil;botitas;Reebok;23;Niño;570;infantil18.jpg;NO;calzado ligero y divertido para niños
+869;Calzado;Infantil;sandalias de verano;Puma;18;Niño;580;infantil19.jpg;NO;calzado ligero y divertido para niños
+059;Calzado;Infantil;zapatos de piel;Gucci;19;Niño;590;infantil20.jpg;NO;calzado ligero y divertido para niños
+712;Calzado;Infantil;tenis escolares;Nike;20;Niño;600;infantil21.jpg;NO;calzado ligero y divertido para niños
+663;Calzado;Infantil;botitas de lluvia;Adidas;21;Niño;610;infantil22.jpg;NO;calzado ligero y divertido para niños
+380;Calzado;Infantil;sandalias infantiles;Vans;22;Niño;620;infantil23.jpg;NO;calzado ligero y divertido para niños
+274;Calzado;Infantil;botas;Timberland;23;Niño;630;infantil24.jpg;NO;calzado ligero y divertido para niños
+901;Calzado;Infantil;sandalias;Jordan;18;Niño;640;infantil25.jpg;NO;calzado ligero y divertido para niños
+438;Calzado;Infantil;sandalias;Crocs;19;Niño;650;infantil26.jpg;NO;calzado ligero y divertido para niños
+024;Calzado;Infantil;zapatos deportivos;Converse;20;Niño;660;infantil27.jpg;NO;calzado ligero y divertido para niño
+691;Ropa;Caballero; Playera casual; Nike; M; Hombre; 300; nike.jpg; NO; Manga corta y tela delgada  
+139;Ropa;Caballero; Playera casual; Nike; M; Hombre; 250; nike 1.jpg; NO; Tela delgada, manga corta en color negro
+523;Ropa;Caballero; Playera casual; Nike; G; Hombre; 300; nike 2.jpg; NO; Color blanco con diseño de pintura salpicada
+875;Ropa;Caballero; Playera casual; Nike; M; Hombre; 250; nike 3.jpg; NO; Tela delgada con estampado
+740;Ropa;Caballero; Licra deportiva; Nike; G; Hombre; 300; nike 4.jpg; NO; Tela delgada y transpirable
+328;Ropa;Caballero; Playera casual; Nike; G; Hombre; 300; nike 5.jpg; NO; Tela transpirable
+286;Ropa;Caballero; Sudadera deportiva; Nike; G; Hombre; 350; nike 6.jpg; NO; Tela térmica
+067;Ropa;Caballero; Playera deportiva; Nike;CH;Mujer; 350; nike 7.jpg;NO; Tela transpirable ajustada
+951;Ropa;Caballero; Playera deportiva; Nike; G; Hombre; 400; nike 8.jpg; NO; Tela transpirable 
+784;Ropa;Caballero; Playera futbol aficionado; Nike; G; Hombre; 400; nike 9.jpg; NO; Tela delgada
+298;Ropa;Caballero; Playera casual; Nike; G; Hombre; 350; nike 10.jpg; NO; Tela resistente a movimiento brusco
+102;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 1.jpg; NO; Tela comoda y ligera de manga corta
+640;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 2.jpg; NO; Tela comoda y ligera de manga corta 
+705;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 3.jpg; NO; Tela ligera y modelo a cuadros
+043;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 4.jpg; NO; Modelo de cuados color negro
+235;Ropa;Caballero; Camisa formal; Zeroyaa; G; hombre; 400; camisa 5.jpg; NO; Tela ligera de manga larga
+968;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 6.jpg; NO; Tela ligera y comoda
+501;Ropa;Caballero; Camisa formal; Zeroyaa; G; Hombre; 400; camisa 7.jpg; NO; Color banco de manga larga
+389;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa1.jpg; NO; Tela suave
+115;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa2.jpg; NO; Tela suave y comoda
+340;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 3.jpg; NO; Tela comoda
+062;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 4.jpg; NO; Tela ligera
+849;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 5.jpg; NO; Tela ligera
+271;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 6.jpg; NO; Tela comoda
+816;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 7.jpg; NO; Tela ligera
+420;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 8.jpg; NO; Tela ligera 
+574;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 9.jpg; NO; Tela ligera
+731;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 10.jpg; NO; Tela de algodón 
+398;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 11.jpg; NO; Tela ligera 
+947;Ropa;Dama; Blusa casual; H&M; M; Mujer; 300; blusa 12.jpg; NO; Tela ligera
+222;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 13.jpg; NO; Tela de algodon
+095;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 14.jpg; NO; Tela de algodón
+662;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 15.jpg; NO; Tela de algodón
+837;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; blusa 16.jpg; NO; Tela ligera
+556;Ropa;Dama; Blusa casual; H&M; M; Mujer; 350; Blusa 17.jpg; NO; Tela ligera
+160;Ropa;Caballero; Jogger; Cuidado con el perro; G; Hombre; 300; pantalon 1.jpg; NO; Tela comoda color negro 
+029;Ropa;Caballero; Pantalon casual; H&M; G; Hombre; 350; pantalon 2.jpg; NO; Pantalon de mezclilla
+370;Ropa;Caballero; Pans; H&M; G; Hombre; 400; pantalon 3.jpg; NO; Tela comoda
+944;Ropa;Caballero; Pantalon de vestir; H&M; G; Hombre; 450; pantalon 4.jpg; NO; Tela ligera
+718;Ropa;Caballero; Jogger; H&M; G; Hombre; 400; pantalon 5.jpg; NO; Tela ligera y comoda
+683;Ropa;Caballero; Pans; H&M; G; Hombre; 400; pantalon 6.jpg; NO; Tela ligera y comoda
+034;Ropa;Caballero; Pantalon de vestir; H&M; G; Hombre; 450; pantalon 7.jpg; NO; Tela ligera
+799;Ropa;Caballero; Pans; H&M; G; Hombre; 350; pantalon 8.jpg; NO; Tela ligera y comoda
+651;Ropa;Caballero; Pans; H&M; G; Hombre; 350; pantalon 9.jpg; NO; Tela ligera y comoda
+180;Ropa;Caballero; Pantalon casual; H&M; G; Hombre; 350; pantalon 10.jpg; NO; Tela de mezclilla 
+291;Ropa;Dama; Short deportivo; Adidas; M; Mujer; 400; short 1.jpg; NO; Tela ligera y comoda
+057;Ropa;Caballero; Short deportivo; Nike; M; Hombre; 450; short 2.jpg; NO; Tela ligera y comoda
+330;Ropa;Dama; Short casual; H&M; M; Mujer; 350; short 3.jpg; NO; Tela de mezclilla
+883;Ropa;Dama; Shor casual; H&M; M; Mujer; 350; short 4.jpg; NO; Tela ligera
+478;Ropa;Dama; Short casual; H&M; M; Mujer; 400; short 5.jpg; NO; Tela de mezclilla
+722;Ropa;Dama; Short casual; H&M; M; Mujer; 350; short 6.jpg; NO; Tela ligera y comoda
+384;Ropa;Dama; Short casual; H&M; M; Mujer; 400; short 7.jpg; NO; Tela de mezclilla
+653;Ropa;Dama; Short moderno; H&M; M; Mujer; 350; short 8.jpg; NO; Tela de mezclilla
+981;Ropa;Caballero; Short casual; H&M; M; Mujer; 300; short 9.jpg; NO; Tela tipo mezclila
+496;Ropa;Caballero; Short moderno; H&M; M; Mujer; 350; short 10.jpg; NO; Tela tipo mezclilla
+194;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playeramarca1.jpg; NO; Tela ligera
+847;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 2.jpg; NO; Tela ligera
+560;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 3.jpg; NO; Tela ligera
+386;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 4.jpg; NO; Tela ligera
+201;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 5.jpg; NO; Tela ligera
+679;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 6.jpg; NO; Tela ligera
+970;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 7.jpg; NO; Tela ligera
+318;Ropa;Caballero; Playera casual; Milano; M; Hombre; 500; playera marca 7.jpg; NO; Tela ligera
+493;Ropa;Caballero; Playera casual; Hugo Boss; M; Hombre; 500; playera marca 8.jpg; NO; Tela ligera
+875;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 9.jpg; NO; Tela ligera
+064;Ropa;Caballero; Playera casual; Gucci; M; Hombre; 500; playera marca 10.jpg; NO; Tela ligera
+150;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 11.jpg; NO; Tela ligera
+519;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 12.jpg; NO; Tela ligera
+225;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 13.jpg; NO; Tela ligera
+010;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 14.jpg; NO; Tela ligera
+887;Ropa;Caballero; Playera casual; Dolce & Gabbana; M; Hombre; 500; playera marca 15.jpg; NO; Tela ligera
+906;Ropa; Infantil; Playera casual; Baby crazy; CH; Niño; 400; playera niño 1.jpg; NO; Tela ligera
+173;Ropa; Infantil; Playera casual; Baby crazy; CH; Niño; 400; playera niño 2.jpg; NO; Tela ligera
+595;Ropa; Infantil; Playera casual; Baby crazy; CH; Niño; 400; playera niño 3.jpg; NO; Tela ligera
+308;Ropa; Infantil; Playera casual; Baby crazy; CH; Niño; 400; playera niño 4.jpg; NO; Tela ligera
+761;Ropa; Infantil; Playera casual; Baby crazy; CH; Niño; 400; playera niño 5.jpg; NO; Tela ligera
+031;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 1.jpg; NO; Tela ligera
+788;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 2.jpg; NO; Tela ligera
+507;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 3.jpg; NO; Tela ligera
+635;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 4.jpg; NO; Tela ligera
+282;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 5.jpg; NO; Tela ligera
+916;Ropa; Infantil; Playera casual; Baby crazy; CH; Niña; 400; playera niña 6.jpg; NO; Tela ligera
+
+
+000;Ropa;Caballero;Playera Oversize;Addidas;CH;Hombre;430.0;IN-IZ2474-5_1764348389497.jpg;NO;Es fresca y comoda
